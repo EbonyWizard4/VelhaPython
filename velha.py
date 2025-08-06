@@ -1,5 +1,7 @@
 # tabuleiro do jogo
 
+GAME = True
+
 def mostra_tabuleiro(tab):
     for linha in tab:
         print(" | ".join(linha))
@@ -29,7 +31,8 @@ def verifica_vitoria(tab, jogador):
 tabuleiro = [['1','2','3'],['4','5','6'],['7','8','9']]
 jogador_atual = 'X'
 
-for rodada in range(9):
+while GAME:
+
     mostra_tabuleiro(tabuleiro)
     escolha = input(f"Jogador {jogador_atual} escolha uma posição de 1 a 9: ")
     posicao = int(escolha) -1
